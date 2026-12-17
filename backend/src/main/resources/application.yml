@@ -1,0 +1,21 @@
+# Default profile = local: H2 file database, dev JWT secret, CORS for the Vite dev server.
+server:
+  port: ${PORT:8080}
+
+spring:
+  datasource:
+    # Override with SPRING_DATASOURCE_URL / _USERNAME / _PASSWORD, or set DATABASE_URL.
+    url: jdbc:h2:file:./data/dsa-tracker
+    username: sa
+    password: ""
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: update
+
+app:
+  frontend-url: ${FRONTEND_URL:http://localhost:5173}
+  jwt:
+    secret: ${JWT_SECRET:}
+    expiration-days: 30
+    require-secret: false

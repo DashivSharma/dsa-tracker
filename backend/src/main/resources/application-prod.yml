@@ -1,0 +1,10 @@
+app:
+  jwt:
+    require-secret: true
+
+# The API explorer is for development. Remove these two lines if you want it public.
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false

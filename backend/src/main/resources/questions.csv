@@ -1,0 +1,313 @@
+order,title,slug,difficulty,topic,phase,url
+1,Two Sum,two-sum,Easy,Hash map / hash set lookup,Arrays & hashing,https://leetcode.com/problems/two-sum/
+2,Contains Duplicate,contains-duplicate,Easy,Hash map / hash set lookup,Arrays & hashing,https://leetcode.com/problems/contains-duplicate/
+3,Valid Anagram,valid-anagram,Easy,Hash map / hash set lookup,Arrays & hashing,https://leetcode.com/problems/valid-anagram/
+4,Count Pairs with Absolute Difference k,count-number-of-pairs-with-absolute-difference-k,Easy,Hash map / hash set lookup,Arrays & hashing,https://leetcode.com/problems/count-number-of-pairs-with-absolute-difference-k/
+5,Majority Element,majority-element,Easy,Boyer-Moore majority vote,Arrays & hashing,https://leetcode.com/problems/majority-element/
+6,Missing Number,missing-number,Easy,Cyclic sort,Arrays & hashing,https://leetcode.com/problems/missing-number/
+7,Group Anagrams,group-anagrams,Medium,Hash map / hash set lookup,Arrays & hashing,https://leetcode.com/problems/group-anagrams/
+8,Longest Consecutive Sequence,longest-consecutive-sequence,Medium,Hash map / hash set lookup,Arrays & hashing,https://leetcode.com/problems/longest-consecutive-sequence/
+9,4Sum II,4sum-ii,Medium,Hash map / hash set lookup,Arrays & hashing,https://leetcode.com/problems/4sum-ii/
+10,Largest Outlier in an Array,identify-the-largest-outlier-in-an-array,Medium,Hash map / hash set lookup,Arrays & hashing,https://leetcode.com/problems/identify-the-largest-outlier-in-an-array/
+11,Majority Element II,majority-element-ii,Medium,Boyer-Moore majority vote,Arrays & hashing,https://leetcode.com/problems/majority-element-ii/
+12,Maximum Subarray,maximum-subarray,Medium,Kadane's algorithm,Arrays & hashing,https://leetcode.com/problems/maximum-subarray/
+13,Maximum Product Subarray,maximum-product-subarray,Medium,Kadane's algorithm,Arrays & hashing,https://leetcode.com/problems/maximum-product-subarray/
+14,Maximum Sum Circular Subarray,maximum-sum-circular-subarray,Medium,Kadane's algorithm,Arrays & hashing,https://leetcode.com/problems/maximum-sum-circular-subarray/
+15,Rotate Image,rotate-image,Medium,Simulation and matrix traversal,Arrays & hashing,https://leetcode.com/problems/rotate-image/
+16,Set Matrix Zeroes,set-matrix-zeroes,Medium,Simulation and matrix traversal,Arrays & hashing,https://leetcode.com/problems/set-matrix-zeroes/
+17,Spiral Matrix,spiral-matrix,Medium,Simulation and matrix traversal,Arrays & hashing,https://leetcode.com/problems/spiral-matrix/
+18,Next Permutation,next-permutation,Medium,Simulation and matrix traversal,Arrays & hashing,https://leetcode.com/problems/next-permutation/
+19,Find the Duplicate Number,find-the-duplicate-number,Medium,Cyclic sort,Arrays & hashing,https://leetcode.com/problems/find-the-duplicate-number/
+20,First Missing Positive,first-missing-positive,Hard,Cyclic sort,Arrays & hashing,https://leetcode.com/problems/first-missing-positive/
+21,Valid Palindrome,valid-palindrome,Easy,Two pointers,Two pointers,https://leetcode.com/problems/valid-palindrome/
+22,Move Zeroes,move-zeroes,Easy,Two pointers,Two pointers,https://leetcode.com/problems/move-zeroes/
+23,Remove Duplicates from Sorted Array,remove-duplicates-from-sorted-array,Easy,Two pointers,Two pointers,https://leetcode.com/problems/remove-duplicates-from-sorted-array/
+24,Two Sum II - Input Array Is Sorted,two-sum-ii-input-array-is-sorted,Medium,Two pointers,Two pointers,https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/
+25,3Sum,3sum,Medium,Two pointers,Two pointers,https://leetcode.com/problems/3sum/
+26,Container With Most Water,container-with-most-water,Medium,Two pointers,Two pointers,https://leetcode.com/problems/container-with-most-water/
+27,Sort Colors,sort-colors,Medium,Two pointers,Two pointers,https://leetcode.com/problems/sort-colors/
+28,Count the Number of Fair Pairs,count-the-number-of-fair-pairs,Medium,Two pointers,Two pointers,https://leetcode.com/problems/count-the-number-of-fair-pairs/
+29,Number of Subsequences That Satisfy the Given Sum Condition,number-of-subsequences-that-satisfy-the-given-sum-condition,Medium,Two pointers,Two pointers,https://leetcode.com/problems/number-of-subsequences-that-satisfy-the-given-sum-condition/
+30,Trapping Rain Water,trapping-rain-water,Hard,Two pointers,Two pointers,https://leetcode.com/problems/trapping-rain-water/
+31,Longest Substring Without Repeating Characters,longest-substring-without-repeating-characters,Medium,Sliding window,Sliding window,https://leetcode.com/problems/longest-substring-without-repeating-characters/
+32,Longest Repeating Character Replacement,longest-repeating-character-replacement,Medium,Sliding window,Sliding window,https://leetcode.com/problems/longest-repeating-character-replacement/
+33,Permutation in String,permutation-in-string,Medium,Sliding window,Sliding window,https://leetcode.com/problems/permutation-in-string/
+34,Find All Anagrams in a String,find-all-anagrams-in-a-string,Medium,Sliding window,Sliding window,https://leetcode.com/problems/find-all-anagrams-in-a-string/
+35,Max Consecutive Ones III,max-consecutive-ones-iii,Medium,Sliding window,Sliding window,https://leetcode.com/problems/max-consecutive-ones-iii/
+36,Minimum Size Subarray Sum,minimum-size-subarray-sum,Medium,Sliding window,Sliding window,https://leetcode.com/problems/minimum-size-subarray-sum/
+37,Subarray Product Less Than K,subarray-product-less-than-k,Medium,Sliding window,Sliding window,https://leetcode.com/problems/subarray-product-less-than-k/
+38,Binary Subarrays With Sum,binary-subarrays-with-sum,Medium,Sliding window,Sliding window,https://leetcode.com/problems/binary-subarrays-with-sum/
+39,Number of Substrings Containing All Three Characters,number-of-substrings-containing-all-three-characters,Medium,Sliding window,Sliding window,https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/
+40,Minimum Operations to Reduce X to Zero,minimum-operations-to-reduce-x-to-zero,Medium,Sliding window,Sliding window,https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/
+41,Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit,longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit,Medium,Monotonic deque,Sliding window,https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/
+42,Minimum Window Substring,minimum-window-substring,Hard,Sliding window,Sliding window,https://leetcode.com/problems/minimum-window-substring/
+43,Sliding Window Maximum,sliding-window-maximum,Hard,Monotonic deque,Sliding window,https://leetcode.com/problems/sliding-window-maximum/
+44,Range Sum Query - Immutable,range-sum-query-immutable,Easy,Prefix sum,Prefix sums & difference arrays,https://leetcode.com/problems/range-sum-query-immutable/
+45,Find Pivot Index,find-pivot-index,Easy,Prefix sum,Prefix sums & difference arrays,https://leetcode.com/problems/find-pivot-index/
+46,Product of Array Except Self,product-of-array-except-self,Medium,Prefix sum,Prefix sums & difference arrays,https://leetcode.com/problems/product-of-array-except-self/
+47,Subarray Sum Equals K,subarray-sum-equals-k,Medium,Prefix sum,Prefix sums & difference arrays,https://leetcode.com/problems/subarray-sum-equals-k/
+48,Contiguous Array,contiguous-array,Medium,Prefix sum,Prefix sums & difference arrays,https://leetcode.com/problems/contiguous-array/
+49,Subarray Sums Divisible by K,subarray-sums-divisible-by-k,Medium,Prefix sum,Prefix sums & difference arrays,https://leetcode.com/problems/subarray-sums-divisible-by-k/
+50,Find the Longest Substring Containing Vowels in Even Counts,find-the-longest-substring-containing-vowels-in-even-counts,Medium,Prefix sum,Prefix sums & difference arrays,https://leetcode.com/problems/find-the-longest-substring-containing-vowels-in-even-counts/
+51,Subarray Sums II,cses-1661,Medium,Prefix sum,Prefix sums & difference arrays,https://cses.fi/problemset/task/1661
+52,Items in Containers,plates-between-candles,Medium,Prefix sum,Prefix sums & difference arrays,https://leetcode.com/problems/plates-between-candles/
+53,Range Sum Query 2D - Immutable,range-sum-query-2d-immutable,Medium,2D prefix sums,Prefix sums & difference arrays,https://leetcode.com/problems/range-sum-query-2d-immutable/
+54,Car Pooling,car-pooling,Medium,Difference array and line sweep,Prefix sums & difference arrays,https://leetcode.com/problems/car-pooling/
+55,Corporate Flight Bookings,corporate-flight-bookings,Medium,Difference array and line sweep,Prefix sums & difference arrays,https://leetcode.com/problems/corporate-flight-bookings/
+56,Restaurant Customers,cses-1619,Medium,Difference array and line sweep,Prefix sums & difference arrays,https://cses.fi/problemset/task/1619
+57,Binary Search,binary-search,Easy,Binary search,Binary search,https://leetcode.com/problems/binary-search/
+58,Kth Missing Positive Number,kth-missing-positive-number,Easy,Binary search,Binary search,https://leetcode.com/problems/kth-missing-positive-number/
+59,Find First and Last Position of Element in Sorted Array,find-first-and-last-position-of-element-in-sorted-array,Medium,Binary search,Binary search,https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/
+60,Search in Rotated Sorted Array,search-in-rotated-sorted-array,Medium,Binary search,Binary search,https://leetcode.com/problems/search-in-rotated-sorted-array/
+61,Find Minimum in Rotated Sorted Array,find-minimum-in-rotated-sorted-array,Medium,Binary search,Binary search,https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/
+62,Single Element in a Sorted Array,single-element-in-a-sorted-array,Medium,Binary search,Binary search,https://leetcode.com/problems/single-element-in-a-sorted-array/
+63,Find Peak Element,find-peak-element,Medium,Binary search,Binary search,https://leetcode.com/problems/find-peak-element/
+64,Search a 2D Matrix,search-a-2d-matrix,Medium,Binary search,Binary search,https://leetcode.com/problems/search-a-2d-matrix/
+65,Search a 2D Matrix II,search-a-2d-matrix-ii,Medium,Binary search,Binary search,https://leetcode.com/problems/search-a-2d-matrix-ii/
+66,Koko Eating Bananas,koko-eating-bananas,Medium,Binary search on the answer,Binary search,https://leetcode.com/problems/koko-eating-bananas/
+67,Capacity To Ship Packages Within D Days,capacity-to-ship-packages-within-d-days,Medium,Binary search on the answer,Binary search,https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/
+68,Find the Smallest Divisor Given a Threshold,find-the-smallest-divisor-given-a-threshold,Medium,Binary search on the answer,Binary search,https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/
+69,Minimum Number of Days to Make m Bouquets,minimum-number-of-days-to-make-m-bouquets,Medium,Binary search on the answer,Binary search,https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/
+70,Magnetic Force Between Two Balls,magnetic-force-between-two-balls,Medium,Binary search on the answer,Binary search,https://leetcode.com/problems/magnetic-force-between-two-balls/
+71,Minimum Time to Repair Cars,minimum-time-to-repair-cars,Medium,Binary search on the answer,Binary search,https://leetcode.com/problems/minimum-time-to-repair-cars/
+72,Factory Machines,cses-1620,Medium,Binary search on the answer,Binary search,https://cses.fi/problemset/task/1620
+73,Minimum Time for n Cab Trips,minimum-time-to-complete-trips,Medium,Binary search on the answer,Binary search,https://leetcode.com/problems/minimum-time-to-complete-trips/
+74,Median of Two Sorted Arrays,median-of-two-sorted-arrays,Hard,Binary search,Binary search,https://leetcode.com/problems/median-of-two-sorted-arrays/
+75,Split Array Largest Sum,split-array-largest-sum,Hard,Binary search on the answer,Binary search,https://leetcode.com/problems/split-array-largest-sum/
+76,Longest Common Prefix,longest-common-prefix,Easy,"String matching (KMP, Z, Rabin-Karp)",Strings,https://leetcode.com/problems/longest-common-prefix/
+77,Rotate String,rotate-string,Easy,"String matching (KMP, Z, Rabin-Karp)",Strings,https://leetcode.com/problems/rotate-string/
+78,Find the Index of the First Occurrence in a String,find-the-index-of-the-first-occurrence-in-a-string,Easy,"String matching (KMP, Z, Rabin-Karp)",Strings,https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/
+79,Valid Palindrome II,valid-palindrome-ii,Easy,Palindromic substrings,Strings,https://leetcode.com/problems/valid-palindrome-ii/
+80,Reverse Words in a String,reverse-words-in-a-string,Medium,"String matching (KMP, Z, Rabin-Karp)",Strings,https://leetcode.com/problems/reverse-words-in-a-string/
+81,String to Integer (atoi),string-to-integer-atoi,Medium,"String matching (KMP, Z, Rabin-Karp)",Strings,https://leetcode.com/problems/string-to-integer-atoi/
+82,Multiply Strings,multiply-strings,Medium,"String matching (KMP, Z, Rabin-Karp)",Strings,https://leetcode.com/problems/multiply-strings/
+83,Repeated DNA Sequences,repeated-dna-sequences,Medium,"String matching (KMP, Z, Rabin-Karp)",Strings,https://leetcode.com/problems/repeated-dna-sequences/
+84,IP Check (Validate IPv4 / IPv6),validate-ip-address,Medium,"String matching (KMP, Z, Rabin-Karp)",Strings,https://leetcode.com/problems/validate-ip-address/
+85,Longest Palindromic Substring,longest-palindromic-substring,Medium,Palindromic substrings,Strings,https://leetcode.com/problems/longest-palindromic-substring/
+86,Palindromic Substrings,palindromic-substrings,Medium,Palindromic substrings,Strings,https://leetcode.com/problems/palindromic-substrings/
+87,Reverse Linked List,reverse-linked-list,Easy,In-place reversal,Linked lists,https://leetcode.com/problems/reverse-linked-list/
+88,Merge Two Sorted Lists,merge-two-sorted-lists,Easy,In-place reversal,Linked lists,https://leetcode.com/problems/merge-two-sorted-lists/
+89,Middle of the Linked List,middle-of-the-linked-list,Easy,Fast and slow pointers,Linked lists,https://leetcode.com/problems/middle-of-the-linked-list/
+90,Linked List Cycle,linked-list-cycle,Easy,Fast and slow pointers,Linked lists,https://leetcode.com/problems/linked-list-cycle/
+91,Palindrome Linked List,palindrome-linked-list,Easy,Fast and slow pointers,Linked lists,https://leetcode.com/problems/palindrome-linked-list/
+92,Intersection of Two Linked Lists,intersection-of-two-linked-lists,Easy,Fast and slow pointers,Linked lists,https://leetcode.com/problems/intersection-of-two-linked-lists/
+93,Reverse Linked List II,reverse-linked-list-ii,Medium,In-place reversal,Linked lists,https://leetcode.com/problems/reverse-linked-list-ii/
+94,Rotate List,rotate-list,Medium,In-place reversal,Linked lists,https://leetcode.com/problems/rotate-list/
+95,Add Two Numbers,add-two-numbers,Medium,In-place reversal,Linked lists,https://leetcode.com/problems/add-two-numbers/
+96,Copy List with Random Pointer,copy-list-with-random-pointer,Medium,In-place reversal,Linked lists,https://leetcode.com/problems/copy-list-with-random-pointer/
+97,Linked List Cycle II,linked-list-cycle-ii,Medium,Fast and slow pointers,Linked lists,https://leetcode.com/problems/linked-list-cycle-ii/
+98,Remove Nth Node From End of List,remove-nth-node-from-end-of-list,Medium,Fast and slow pointers,Linked lists,https://leetcode.com/problems/remove-nth-node-from-end-of-list/
+99,Reorder List,reorder-list,Medium,Fast and slow pointers,Linked lists,https://leetcode.com/problems/reorder-list/
+100,Sort List,sort-list,Medium,Fast and slow pointers,Linked lists,https://leetcode.com/problems/sort-list/
+101,Reverse Nodes in k-Group,reverse-nodes-in-k-group,Hard,In-place reversal,Linked lists,https://leetcode.com/problems/reverse-nodes-in-k-group/
+102,Valid Parentheses,valid-parentheses,Easy,Stack for matching and expression parsing,Stacks & monotonic stacks,https://leetcode.com/problems/valid-parentheses/
+103,Next Greater Element I,next-greater-element-i,Easy,Monotonic stack,Stacks & monotonic stacks,https://leetcode.com/problems/next-greater-element-i/
+104,Min Stack,min-stack,Medium,Stack for matching and expression parsing,Stacks & monotonic stacks,https://leetcode.com/problems/min-stack/
+105,Evaluate Reverse Polish Notation,evaluate-reverse-polish-notation,Medium,Stack for matching and expression parsing,Stacks & monotonic stacks,https://leetcode.com/problems/evaluate-reverse-polish-notation/
+106,Decode String,decode-string,Medium,Stack for matching and expression parsing,Stacks & monotonic stacks,https://leetcode.com/problems/decode-string/
+107,Asteroid Collision,asteroid-collision,Medium,Stack for matching and expression parsing,Stacks & monotonic stacks,https://leetcode.com/problems/asteroid-collision/
+108,Minimum Remove to Make Valid Parentheses,minimum-remove-to-make-valid-parentheses,Medium,Stack for matching and expression parsing,Stacks & monotonic stacks,https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/
+109,Basic Calculator II,basic-calculator-ii,Medium,Stack for matching and expression parsing,Stacks & monotonic stacks,https://leetcode.com/problems/basic-calculator-ii/
+110,Array Burst,remove-all-adjacent-duplicates-in-string-ii,Medium,Stack for matching and expression parsing,Stacks & monotonic stacks,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii/
+111,Daily Temperatures,daily-temperatures,Medium,Monotonic stack,Stacks & monotonic stacks,https://leetcode.com/problems/daily-temperatures/
+112,Next Greater Element II,next-greater-element-ii,Medium,Monotonic stack,Stacks & monotonic stacks,https://leetcode.com/problems/next-greater-element-ii/
+113,Online Stock Span,online-stock-span,Medium,Monotonic stack,Stacks & monotonic stacks,https://leetcode.com/problems/online-stock-span/
+114,Remove K Digits,remove-k-digits,Medium,Monotonic stack,Stacks & monotonic stacks,https://leetcode.com/problems/remove-k-digits/
+115,132 Pattern,132-pattern,Medium,Monotonic stack,Stacks & monotonic stacks,https://leetcode.com/problems/132-pattern/
+116,Sum of Subarray Minimums,sum-of-subarray-minimums,Medium,Monotonic stack,Stacks & monotonic stacks,https://leetcode.com/problems/sum-of-subarray-minimums/
+117,Car Fleet,car-fleet,Medium,Monotonic stack,Stacks & monotonic stacks,https://leetcode.com/problems/car-fleet/
+118,Largest Rectangle in Histogram,largest-rectangle-in-histogram,Hard,Monotonic stack,Stacks & monotonic stacks,https://leetcode.com/problems/largest-rectangle-in-histogram/
+119,Maximal Rectangle,maximal-rectangle,Hard,Monotonic stack,Stacks & monotonic stacks,https://leetcode.com/problems/maximal-rectangle/
+120,Apple Division,cses-1623,Easy,"Subsets, permutations, combinations",Recursion & backtracking,https://cses.fi/problemset/task/1623
+121,Subsets,subsets,Medium,"Subsets, permutations, combinations",Recursion & backtracking,https://leetcode.com/problems/subsets/
+122,Subsets II,subsets-ii,Medium,"Subsets, permutations, combinations",Recursion & backtracking,https://leetcode.com/problems/subsets-ii/
+123,Permutations,permutations,Medium,"Subsets, permutations, combinations",Recursion & backtracking,https://leetcode.com/problems/permutations/
+124,Permutations II,permutations-ii,Medium,"Subsets, permutations, combinations",Recursion & backtracking,https://leetcode.com/problems/permutations-ii/
+125,Combination Sum,combination-sum,Medium,"Subsets, permutations, combinations",Recursion & backtracking,https://leetcode.com/problems/combination-sum/
+126,Combination Sum II,combination-sum-ii,Medium,"Subsets, permutations, combinations",Recursion & backtracking,https://leetcode.com/problems/combination-sum-ii/
+127,Letter Combinations of a Phone Number,letter-combinations-of-a-phone-number,Medium,"Subsets, permutations, combinations",Recursion & backtracking,https://leetcode.com/problems/letter-combinations-of-a-phone-number/
+128,Generate Parentheses,generate-parentheses,Medium,Backtracking,Recursion & backtracking,https://leetcode.com/problems/generate-parentheses/
+129,Word Search,word-search,Medium,Backtracking,Recursion & backtracking,https://leetcode.com/problems/word-search/
+130,Palindrome Partitioning,palindrome-partitioning,Medium,Backtracking,Recursion & backtracking,https://leetcode.com/problems/palindrome-partitioning/
+131,Restore IP Addresses,restore-ip-addresses,Medium,Backtracking,Recursion & backtracking,https://leetcode.com/problems/restore-ip-addresses/
+132,Matchsticks to Square,matchsticks-to-square,Medium,Backtracking,Recursion & backtracking,https://leetcode.com/problems/matchsticks-to-square/
+133,N-Queens,n-queens,Hard,Backtracking,Recursion & backtracking,https://leetcode.com/problems/n-queens/
+134,Last Stone Weight,last-stone-weight,Easy,Top-K elements,Heaps & priority queues,https://leetcode.com/problems/last-stone-weight/
+135,Kth Largest Element in an Array,kth-largest-element-in-an-array,Medium,Top-K elements,Heaps & priority queues,https://leetcode.com/problems/kth-largest-element-in-an-array/
+136,Top K Frequent Elements,top-k-frequent-elements,Medium,Top-K elements,Heaps & priority queues,https://leetcode.com/problems/top-k-frequent-elements/
+137,K Closest Points to Origin,k-closest-points-to-origin,Medium,Top-K elements,Heaps & priority queues,https://leetcode.com/problems/k-closest-points-to-origin/
+138,Task Scheduler,task-scheduler,Medium,Top-K elements,Heaps & priority queues,https://leetcode.com/problems/task-scheduler/
+139,Reorganize String,reorganize-string,Medium,Top-K elements,Heaps & priority queues,https://leetcode.com/problems/reorganize-string/
+140,Furthest Building You Can Reach,furthest-building-you-can-reach,Medium,Top-K elements,Heaps & priority queues,https://leetcode.com/problems/furthest-building-you-can-reach/
+141,Five Star Sellers,maximum-average-pass-ratio,Medium,Top-K elements,Heaps & priority queues,https://leetcode.com/problems/maximum-average-pass-ratio/
+142,Kth Smallest Element in a Sorted Matrix,kth-smallest-element-in-a-sorted-matrix,Medium,K-way merge,Heaps & priority queues,https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/
+143,Find K Pairs with Smallest Sums,find-k-pairs-with-smallest-sums,Medium,K-way merge,Heaps & priority queues,https://leetcode.com/problems/find-k-pairs-with-smallest-sums/
+144,Find Median from Data Stream,find-median-from-data-stream,Hard,Two heaps,Heaps & priority queues,https://leetcode.com/problems/find-median-from-data-stream/
+145,Merge k Sorted Lists,merge-k-sorted-lists,Hard,K-way merge,Heaps & priority queues,https://leetcode.com/problems/merge-k-sorted-lists/
+146,Merge Intervals,merge-intervals,Medium,Merge intervals,Intervals & greedy,https://leetcode.com/problems/merge-intervals/
+147,Insert Interval,insert-interval,Medium,Merge intervals,Intervals & greedy,https://leetcode.com/problems/insert-interval/
+148,Non-overlapping Intervals,non-overlapping-intervals,Medium,Merge intervals,Intervals & greedy,https://leetcode.com/problems/non-overlapping-intervals/
+149,Minimum Number of Arrows to Burst Balloons,minimum-number-of-arrows-to-burst-balloons,Medium,Merge intervals,Intervals & greedy,https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/
+150,Interval List Intersections,interval-list-intersections,Medium,Merge intervals,Intervals & greedy,https://leetcode.com/problems/interval-list-intersections/
+151,Room Allocation,cses-1164,Medium,Merge intervals,Intervals & greedy,https://cses.fi/problemset/task/1164
+152,Movie Festival,cses-1629,Medium,Merge intervals,Intervals & greedy,https://cses.fi/problemset/task/1629
+153,Jump Game,jump-game,Medium,Greedy,Intervals & greedy,https://leetcode.com/problems/jump-game/
+154,Jump Game II,jump-game-ii,Medium,Greedy,Intervals & greedy,https://leetcode.com/problems/jump-game-ii/
+155,Gas Station,gas-station,Medium,Greedy,Intervals & greedy,https://leetcode.com/problems/gas-station/
+156,Partition Labels,partition-labels,Medium,Greedy,Intervals & greedy,https://leetcode.com/problems/partition-labels/
+157,Best Time to Buy and Sell Stock II,best-time-to-buy-and-sell-stock-ii,Medium,Greedy,Intervals & greedy,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/
+158,Hand of Straights,hand-of-straights,Medium,Greedy,Intervals & greedy,https://leetcode.com/problems/hand-of-straights/
+159,Valid Parenthesis String,valid-parenthesis-string,Medium,Greedy,Intervals & greedy,https://leetcode.com/problems/valid-parenthesis-string/
+160,Largest Number,largest-number,Medium,Greedy,Intervals & greedy,https://leetcode.com/problems/largest-number/
+161,Tasks and Deadlines,cses-1630,Medium,Greedy,Intervals & greedy,https://cses.fi/problemset/task/1630
+162,Missing Coin Sum,cses-2183,Medium,Greedy,Intervals & greedy,https://cses.fi/problemset/task/2183
+163,Min Deletions to Make Letter Frequencies Unique,minimum-deletions-to-make-character-frequencies-unique,Medium,Greedy,Intervals & greedy,https://leetcode.com/problems/minimum-deletions-to-make-character-frequencies-unique/
+164,Candy,candy,Hard,Greedy,Intervals & greedy,https://leetcode.com/problems/candy/
+165,Binary Tree Inorder Traversal,binary-tree-inorder-traversal,Easy,Tree DFS (paths and recursion),Trees,https://leetcode.com/problems/binary-tree-inorder-traversal/
+166,Maximum Depth of Binary Tree,maximum-depth-of-binary-tree,Easy,Tree DFS (paths and recursion),Trees,https://leetcode.com/problems/maximum-depth-of-binary-tree/
+167,Same Tree,same-tree,Easy,Tree DFS (paths and recursion),Trees,https://leetcode.com/problems/same-tree/
+168,Invert Binary Tree,invert-binary-tree,Easy,Tree DFS (paths and recursion),Trees,https://leetcode.com/problems/invert-binary-tree/
+169,Symmetric Tree,symmetric-tree,Easy,Tree DFS (paths and recursion),Trees,https://leetcode.com/problems/symmetric-tree/
+170,Balanced Binary Tree,balanced-binary-tree,Easy,Tree DFS (paths and recursion),Trees,https://leetcode.com/problems/balanced-binary-tree/
+171,Diameter of Binary Tree,diameter-of-binary-tree,Easy,Tree DFS (paths and recursion),Trees,https://leetcode.com/problems/diameter-of-binary-tree/
+172,Convert Sorted Array to Binary Search Tree,convert-sorted-array-to-binary-search-tree,Easy,BST logic,Trees,https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/
+173,Path Sum II,path-sum-ii,Medium,Tree DFS (paths and recursion),Trees,https://leetcode.com/problems/path-sum-ii/
+174,Path Sum III,path-sum-iii,Medium,Tree DFS (paths and recursion),Trees,https://leetcode.com/problems/path-sum-iii/
+175,Count Complete Tree Nodes,count-complete-tree-nodes,Medium,Tree DFS (paths and recursion),Trees,https://leetcode.com/problems/count-complete-tree-nodes/
+176,Lowest Common Ancestor of a Binary Tree,lowest-common-ancestor-of-a-binary-tree,Medium,Tree DFS (paths and recursion),Trees,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/
+177,All Nodes Distance K in Binary Tree,all-nodes-distance-k-in-binary-tree,Medium,Tree DFS (paths and recursion),Trees,https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/
+178,Amount of Time for Binary Tree to Be Infected,amount-of-time-for-binary-tree-to-be-infected,Medium,Tree DFS (paths and recursion),Trees,https://leetcode.com/problems/amount-of-time-for-binary-tree-to-be-infected/
+179,Binary Tree Level Order Traversal,binary-tree-level-order-traversal,Medium,Tree BFS (level order),Trees,https://leetcode.com/problems/binary-tree-level-order-traversal/
+180,Binary Tree Right Side View,binary-tree-right-side-view,Medium,Tree BFS (level order),Trees,https://leetcode.com/problems/binary-tree-right-side-view/
+181,Binary Tree Zigzag Level Order Traversal,binary-tree-zigzag-level-order-traversal,Medium,Tree BFS (level order),Trees,https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/
+182,Maximum Width of Binary Tree,maximum-width-of-binary-tree,Medium,Tree BFS (level order),Trees,https://leetcode.com/problems/maximum-width-of-binary-tree/
+183,Validate Binary Search Tree,validate-binary-search-tree,Medium,BST logic,Trees,https://leetcode.com/problems/validate-binary-search-tree/
+184,Kth Smallest Element in a BST,kth-smallest-element-in-a-bst,Medium,BST logic,Trees,https://leetcode.com/problems/kth-smallest-element-in-a-bst/
+185,Lowest Common Ancestor of a Binary Search Tree,lowest-common-ancestor-of-a-binary-search-tree,Medium,BST logic,Trees,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/
+186,Delete Node in a BST,delete-node-in-a-bst,Medium,BST logic,Trees,https://leetcode.com/problems/delete-node-in-a-bst/
+187,Binary Search Tree Iterator,binary-search-tree-iterator,Medium,BST logic,Trees,https://leetcode.com/problems/binary-search-tree-iterator/
+188,Recover Binary Search Tree,recover-binary-search-tree,Medium,BST logic,Trees,https://leetcode.com/problems/recover-binary-search-tree/
+189,Construct Binary Tree from Preorder and Inorder Traversal,construct-binary-tree-from-preorder-and-inorder-traversal,Medium,Tree construction and serialization,Trees,https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/
+190,Flatten Binary Tree to Linked List,flatten-binary-tree-to-linked-list,Medium,Tree construction and serialization,Trees,https://leetcode.com/problems/flatten-binary-tree-to-linked-list/
+191,House Robber III,house-robber-iii,Medium,DP on trees,Trees,https://leetcode.com/problems/house-robber-iii/
+192,Subordinates,cses-1674,Medium,DP on trees,Trees,https://cses.fi/problemset/task/1674
+193,Tree Diameter,cses-1131,Medium,DP on trees,Trees,https://cses.fi/problemset/task/1131
+194,Binary Tree Maximum Path Sum,binary-tree-maximum-path-sum,Hard,Tree DFS (paths and recursion),Trees,https://leetcode.com/problems/binary-tree-maximum-path-sum/
+195,Vertical Order Traversal of a Binary Tree,vertical-order-traversal-of-a-binary-tree,Hard,Tree BFS (level order),Trees,https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/
+196,Serialize and Deserialize Binary Tree,serialize-and-deserialize-binary-tree,Hard,Tree construction and serialization,Trees,https://leetcode.com/problems/serialize-and-deserialize-binary-tree/
+197,Binary Tree Cameras,binary-tree-cameras,Hard,DP on trees,Trees,https://leetcode.com/problems/binary-tree-cameras/
+198,Implement Trie (Prefix Tree),implement-trie-prefix-tree,Medium,Trie (prefix tree),Tries,https://leetcode.com/problems/implement-trie-prefix-tree/
+199,Design Add and Search Words Data Structure,design-add-and-search-words-data-structure,Medium,Trie (prefix tree),Tries,https://leetcode.com/problems/design-add-and-search-words-data-structure/
+200,Search Suggestions System,search-suggestions-system,Medium,Trie (prefix tree),Tries,https://leetcode.com/problems/search-suggestions-system/
+201,Maximum XOR of Two Numbers in an Array,maximum-xor-of-two-numbers-in-an-array,Medium,Trie (prefix tree),Tries,https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/
+202,Word Search II,word-search-ii,Hard,Trie (prefix tree),Tries,https://leetcode.com/problems/word-search-ii/
+203,Flood Fill,flood-fill,Easy,Graph BFS and DFS,Graphs,https://leetcode.com/problems/flood-fill/
+204,Counting Rooms,cses-1192,Easy,Graph BFS and DFS,Graphs,https://cses.fi/problemset/task/1192
+205,Number of Islands,number-of-islands,Medium,Graph BFS and DFS,Graphs,https://leetcode.com/problems/number-of-islands/
+206,Max Area of Island,max-area-of-island,Medium,Graph BFS and DFS,Graphs,https://leetcode.com/problems/max-area-of-island/
+207,Clone Graph,clone-graph,Medium,Graph BFS and DFS,Graphs,https://leetcode.com/problems/clone-graph/
+208,Surrounded Regions,surrounded-regions,Medium,Graph BFS and DFS,Graphs,https://leetcode.com/problems/surrounded-regions/
+209,Pacific Atlantic Water Flow,pacific-atlantic-water-flow,Medium,Graph BFS and DFS,Graphs,https://leetcode.com/problems/pacific-atlantic-water-flow/
+210,Evaluate Division,evaluate-division,Medium,Graph BFS and DFS,Graphs,https://leetcode.com/problems/evaluate-division/
+211,Maximal Network Rank,maximal-network-rank,Medium,Graph BFS and DFS,Graphs,https://leetcode.com/problems/maximal-network-rank/
+212,Reorder Routes to Reach City 0,reorder-routes-to-make-all-paths-lead-to-the-city-zero,Medium,Graph BFS and DFS,Graphs,https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero/
+213,Rotting Oranges,rotting-oranges,Medium,Multi-source BFS,Graphs,https://leetcode.com/problems/rotting-oranges/
+214,01 Matrix,01-matrix,Medium,Multi-source BFS,Graphs,https://leetcode.com/problems/01-matrix/
+215,Shortest Path in Binary Matrix,shortest-path-in-binary-matrix,Medium,Multi-source BFS,Graphs,https://leetcode.com/problems/shortest-path-in-binary-matrix/
+216,Open the Lock,open-the-lock,Medium,Multi-source BFS,Graphs,https://leetcode.com/problems/open-the-lock/
+217,Shortest Path with Alternating Colors,shortest-path-with-alternating-colors,Medium,Multi-source BFS,Graphs,https://leetcode.com/problems/shortest-path-with-alternating-colors/
+218,Monsters,cses-1194,Medium,Multi-source BFS,Graphs,https://cses.fi/problemset/task/1194
+219,Is Graph Bipartite?,is-graph-bipartite,Medium,Bipartite check (2-colouring),Graphs,https://leetcode.com/problems/is-graph-bipartite/
+220,Course Schedule,course-schedule,Medium,Topological sort,Graphs,https://leetcode.com/problems/course-schedule/
+221,Course Schedule II,course-schedule-ii,Medium,Topological sort,Graphs,https://leetcode.com/problems/course-schedule-ii/
+222,Find Eventual Safe States,find-eventual-safe-states,Medium,Topological sort,Graphs,https://leetcode.com/problems/find-eventual-safe-states/
+223,Minimum Height Trees,minimum-height-trees,Medium,Topological sort,Graphs,https://leetcode.com/problems/minimum-height-trees/
+224,Longest Flight Route,cses-1680,Medium,Topological sort,Graphs,https://cses.fi/problemset/task/1680
+225,Number of Provinces,number-of-provinces,Medium,Union-find (disjoint set),Graphs,https://leetcode.com/problems/number-of-provinces/
+226,Redundant Connection,redundant-connection,Medium,Union-find (disjoint set),Graphs,https://leetcode.com/problems/redundant-connection/
+227,Number of Operations to Make Network Connected,number-of-operations-to-make-network-connected,Medium,Union-find (disjoint set),Graphs,https://leetcode.com/problems/number-of-operations-to-make-network-connected/
+228,Accounts Merge,accounts-merge,Medium,Union-find (disjoint set),Graphs,https://leetcode.com/problems/accounts-merge/
+229,Most Stones Removed with Same Row or Column,most-stones-removed-with-same-row-or-column,Medium,Union-find (disjoint set),Graphs,https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/
+230,Network Delay Time,network-delay-time,Medium,Dijkstra (weighted shortest path),Graphs,https://leetcode.com/problems/network-delay-time/
+231,Path With Minimum Effort,path-with-minimum-effort,Medium,Dijkstra (weighted shortest path),Graphs,https://leetcode.com/problems/path-with-minimum-effort/
+232,Number of Ways to Arrive at Destination,number-of-ways-to-arrive-at-destination,Medium,Dijkstra (weighted shortest path),Graphs,https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/
+233,Shortest Routes I,cses-1671,Medium,Dijkstra (weighted shortest path),Graphs,https://cses.fi/problemset/task/1671
+234,Flight Discount,cses-1195,Medium,Dijkstra (weighted shortest path),Graphs,https://cses.fi/problemset/task/1195
+235,Cheapest Flights Within K Stops,cheapest-flights-within-k-stops,Medium,Bellman-Ford,Graphs,https://leetcode.com/problems/cheapest-flights-within-k-stops/
+236,Find the City With the Smallest Number of Neighbors at a Threshold Distance,find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance,Medium,Floyd-Warshall,Graphs,https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/
+237,Min Cost to Connect All Points,min-cost-to-connect-all-points,Medium,Minimum spanning tree,Graphs,https://leetcode.com/problems/min-cost-to-connect-all-points/
+238,Road Reparation,cses-1675,Medium,Minimum spanning tree,Graphs,https://cses.fi/problemset/task/1675
+239,Word Ladder,word-ladder,Hard,Multi-source BFS,Graphs,https://leetcode.com/problems/word-ladder/
+240,Bus Routes,bus-routes,Hard,Multi-source BFS,Graphs,https://leetcode.com/problems/bus-routes/
+241,Longest Increasing Path in a Matrix,longest-increasing-path-in-a-matrix,Hard,Topological sort,Graphs,https://leetcode.com/problems/longest-increasing-path-in-a-matrix/
+242,Making A Large Island,making-a-large-island,Hard,Union-find (disjoint set),Graphs,https://leetcode.com/problems/making-a-large-island/
+243,Swim in Rising Water,swim-in-rising-water,Hard,Dijkstra (weighted shortest path),Graphs,https://leetcode.com/problems/swim-in-rising-water/
+244,Climbing Stairs,climbing-stairs,Easy,1D and Fibonacci-style DP,Dynamic programming,https://leetcode.com/problems/climbing-stairs/
+245,Dice Combinations,cses-1633,Easy,1D and Fibonacci-style DP,Dynamic programming,https://cses.fi/problemset/task/1633
+246,Best Time to Buy and Sell Stock,best-time-to-buy-and-sell-stock,Easy,State machine DP (stocks and jobs),Dynamic programming,https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
+247,House Robber,house-robber,Medium,1D and Fibonacci-style DP,Dynamic programming,https://leetcode.com/problems/house-robber/
+248,House Robber II,house-robber-ii,Medium,1D and Fibonacci-style DP,Dynamic programming,https://leetcode.com/problems/house-robber-ii/
+249,Delete and Earn,delete-and-earn,Medium,1D and Fibonacci-style DP,Dynamic programming,https://leetcode.com/problems/delete-and-earn/
+250,Decode Ways,decode-ways,Medium,1D and Fibonacci-style DP,Dynamic programming,https://leetcode.com/problems/decode-ways/
+251,Word Break,word-break,Medium,1D and Fibonacci-style DP,Dynamic programming,https://leetcode.com/problems/word-break/
+252,Split a Digit String into Primes,restore-the-array,Medium,1D and Fibonacci-style DP,Dynamic programming,https://leetcode.com/problems/restore-the-array/
+253,Unique Paths,unique-paths,Medium,Grid and matrix DP,Dynamic programming,https://leetcode.com/problems/unique-paths/
+254,Minimum Path Sum,minimum-path-sum,Medium,Grid and matrix DP,Dynamic programming,https://leetcode.com/problems/minimum-path-sum/
+255,Triangle,triangle,Medium,Grid and matrix DP,Dynamic programming,https://leetcode.com/problems/triangle/
+256,Minimum Falling Path Sum,minimum-falling-path-sum,Medium,Grid and matrix DP,Dynamic programming,https://leetcode.com/problems/minimum-falling-path-sum/
+257,Maximal Square,maximal-square,Medium,Grid and matrix DP,Dynamic programming,https://leetcode.com/problems/maximal-square/
+258,Partition Equal Subset Sum,partition-equal-subset-sum,Medium,0/1 knapsack,Dynamic programming,https://leetcode.com/problems/partition-equal-subset-sum/
+259,Target Sum,target-sum,Medium,0/1 knapsack,Dynamic programming,https://leetcode.com/problems/target-sum/
+260,Ones and Zeroes,ones-and-zeroes,Medium,0/1 knapsack,Dynamic programming,https://leetcode.com/problems/ones-and-zeroes/
+261,Book Shop,cses-1158,Medium,0/1 knapsack,Dynamic programming,https://cses.fi/problemset/task/1158
+262,Coin Change,coin-change,Medium,Unbounded knapsack,Dynamic programming,https://leetcode.com/problems/coin-change/
+263,Coin Change II,coin-change-ii,Medium,Unbounded knapsack,Dynamic programming,https://leetcode.com/problems/coin-change-ii/
+264,Combination Sum IV,combination-sum-iv,Medium,Unbounded knapsack,Dynamic programming,https://leetcode.com/problems/combination-sum-iv/
+265,Perfect Squares,perfect-squares,Medium,Unbounded knapsack,Dynamic programming,https://leetcode.com/problems/perfect-squares/
+266,Longest Common Subsequence,longest-common-subsequence,Medium,Two-sequence DP (LCS),Dynamic programming,https://leetcode.com/problems/longest-common-subsequence/
+267,Edit Distance,edit-distance,Medium,Two-sequence DP (LCS),Dynamic programming,https://leetcode.com/problems/edit-distance/
+268,Maximum Length of Repeated Subarray,maximum-length-of-repeated-subarray,Medium,Two-sequence DP (LCS),Dynamic programming,https://leetcode.com/problems/maximum-length-of-repeated-subarray/
+269,Interleaving String,interleaving-string,Medium,Two-sequence DP (LCS),Dynamic programming,https://leetcode.com/problems/interleaving-string/
+270,Longest Increasing Subsequence,longest-increasing-subsequence,Medium,Longest increasing subsequence,Dynamic programming,https://leetcode.com/problems/longest-increasing-subsequence/
+271,Largest Divisible Subset,largest-divisible-subset,Medium,Longest increasing subsequence,Dynamic programming,https://leetcode.com/problems/largest-divisible-subset/
+272,Longest String Chain,longest-string-chain,Medium,Longest increasing subsequence,Dynamic programming,https://leetcode.com/problems/longest-string-chain/
+273,Increasing Subsequence,cses-1145,Medium,Longest increasing subsequence,Dynamic programming,https://cses.fi/problemset/task/1145
+274,Longest Palindromic Subsequence,longest-palindromic-subsequence,Medium,Palindrome DP,Dynamic programming,https://leetcode.com/problems/longest-palindromic-subsequence/
+275,Minimum Score Triangulation of Polygon,minimum-score-triangulation-of-polygon,Medium,Interval DP,Dynamic programming,https://leetcode.com/problems/minimum-score-triangulation-of-polygon/
+276,Removal Game,cses-1097,Medium,Interval DP,Dynamic programming,https://cses.fi/problemset/task/1097
+277,Best Time to Buy and Sell Stock with Cooldown,best-time-to-buy-and-sell-stock-with-cooldown,Medium,State machine DP (stocks and jobs),Dynamic programming,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/
+278,Best Time to Buy and Sell Stock with Transaction Fee,best-time-to-buy-and-sell-stock-with-transaction-fee,Medium,State machine DP (stocks and jobs),Dynamic programming,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/
+279,Frog Jump,frog-jump,Hard,1D and Fibonacci-style DP,Dynamic programming,https://leetcode.com/problems/frog-jump/
+280,Dungeon Game,dungeon-game,Hard,Grid and matrix DP,Dynamic programming,https://leetcode.com/problems/dungeon-game/
+281,Distinct Subsequences,distinct-subsequences,Hard,Two-sequence DP (LCS),Dynamic programming,https://leetcode.com/problems/distinct-subsequences/
+282,Wildcard Matching,wildcard-matching,Hard,Two-sequence DP (LCS),Dynamic programming,https://leetcode.com/problems/wildcard-matching/
+283,Regular Expression Matching,regular-expression-matching,Hard,Two-sequence DP (LCS),Dynamic programming,https://leetcode.com/problems/regular-expression-matching/
+284,Russian Doll Envelopes,russian-doll-envelopes,Hard,Longest increasing subsequence,Dynamic programming,https://leetcode.com/problems/russian-doll-envelopes/
+285,Minimum Insertion Steps to Make a String Palindrome,minimum-insertion-steps-to-make-a-string-palindrome,Hard,Palindrome DP,Dynamic programming,https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/
+286,Burst Balloons,burst-balloons,Hard,Interval DP,Dynamic programming,https://leetcode.com/problems/burst-balloons/
+287,Minimum Cost to Cut a Stick,minimum-cost-to-cut-a-stick,Hard,Interval DP,Dynamic programming,https://leetcode.com/problems/minimum-cost-to-cut-a-stick/
+288,Best Time to Buy and Sell Stock III,best-time-to-buy-and-sell-stock-iii,Hard,State machine DP (stocks and jobs),Dynamic programming,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/
+289,Maximum Profit in Job Scheduling,maximum-profit-in-job-scheduling,Hard,State machine DP (stocks and jobs),Dynamic programming,https://leetcode.com/problems/maximum-profit-in-job-scheduling/
+290,Single Number,single-number,Easy,Bit tricks and bitmasking,Bits & math,https://leetcode.com/problems/single-number/
+291,Number of 1 Bits,number-of-1-bits,Easy,Bit tricks and bitmasking,Bits & math,https://leetcode.com/problems/number-of-1-bits/
+292,Counting Bits,counting-bits,Easy,Bit tricks and bitmasking,Bits & math,https://leetcode.com/problems/counting-bits/
+293,Greatest Common Divisor of Strings,greatest-common-divisor-of-strings,Easy,Math and number theory,Bits & math,https://leetcode.com/problems/greatest-common-divisor-of-strings/
+294,Single Number II,single-number-ii,Medium,Bit tricks and bitmasking,Bits & math,https://leetcode.com/problems/single-number-ii/
+295,Single Number III,single-number-iii,Medium,Bit tricks and bitmasking,Bits & math,https://leetcode.com/problems/single-number-iii/
+296,Sum of Two Integers,sum-of-two-integers,Medium,Bit tricks and bitmasking,Bits & math,https://leetcode.com/problems/sum-of-two-integers/
+297,Bitwise AND of Numbers Range,bitwise-and-of-numbers-range,Medium,Bit tricks and bitmasking,Bits & math,https://leetcode.com/problems/bitwise-and-of-numbers-range/
+298,XOR Queries of a Subarray,xor-queries-of-a-subarray,Medium,Bit tricks and bitmasking,Bits & math,https://leetcode.com/problems/xor-queries-of-a-subarray/
+299,XOR World Queries,total-hamming-distance,Medium,Bit tricks and bitmasking,Bits & math,https://leetcode.com/problems/total-hamming-distance/
+300,Count Primes,count-primes,Medium,Math and number theory,Bits & math,https://leetcode.com/problems/count-primes/
+301,"Pow(x, n)",powx-n,Medium,Math and number theory,Bits & math,https://leetcode.com/problems/powx-n/
+302,Exponentiation,cses-1095,Medium,Math and number theory,Bits & math,https://cses.fi/problemset/task/1095
+303,Counting Divisors,cses-1713,Medium,Math and number theory,Bits & math,https://cses.fi/problemset/task/1713
+304,Binomial Coefficients,cses-1079,Medium,Math and number theory,Bits & math,https://cses.fi/problemset/task/1079
+305,Implement Queue using Stacks,implement-queue-using-stacks,Easy,Data structure design,Design,https://leetcode.com/problems/implement-queue-using-stacks/
+306,LRU Cache,lru-cache,Medium,Data structure design,Design,https://leetcode.com/problems/lru-cache/
+307,Insert Delete GetRandom O(1),insert-delete-getrandom-o1,Medium,Data structure design,Design,https://leetcode.com/problems/insert-delete-getrandom-o1/
+308,Time Based Key-Value Store,time-based-key-value-store,Medium,Data structure design,Design,https://leetcode.com/problems/time-based-key-value-store/
+309,Design Twitter,design-twitter,Medium,Data structure design,Design,https://leetcode.com/problems/design-twitter/
+310,Design Underground System,design-underground-system,Medium,Data structure design,Design,https://leetcode.com/problems/design-underground-system/
+311,Snapshot Array,snapshot-array,Medium,Data structure design,Design,https://leetcode.com/problems/snapshot-array/
+312,LFU Cache,lfu-cache,Hard,Data structure design,Design,https://leetcode.com/problems/lfu-cache/
