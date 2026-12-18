@@ -18,6 +18,15 @@ cd frontend && npm install && npm run dev  # http://localhost:5173
 
 To run against Neon instead of H2, use `backend/scripts/run-neon.sh`.
 
+## Continue on a new machine
+
+1. Install Git, JDK 21, Maven and Node 20 or newer.
+2. `git clone https://github.com/DashivSharma/dsa-tracker.git`, then run it as in "Run it locally" above. Locally it uses an H2 file, so no database setup is needed. Your real data lives in Neon, not on any laptop.
+3. To work against your Neon data, copy the **direct** connection string from the Neon console into a file named `.env.local` in the repo root as `DATABASE_URL_UNPOOLED=...`, then run `backend/scripts/run-neon.sh`. `.env.local` is git-ignored, so never commit it.
+4. Push changes with `git push`. Render and Vercel redeploy automatically.
+
+Nothing secret is stored in this repo. The live values are in the Render environment tab (`DATABASE_URL`, `JWT_SECRET`, `FRONTEND_URL`) and the Vercel environment settings (`VITE_API_URL`). The Neon console can show the connection string again at any time.
+
 ## Deploy
 
 The three parts deploy separately: the database on Neon, the API on Render (or Railway), and the site on Vercel (or Netlify). Deploy in that order, because each step needs a value from the one before.

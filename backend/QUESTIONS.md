@@ -72,3 +72,13 @@
 - Strange Printer (Hard, Dynamic programming: Interval DP)
 - Minimum Difficulty of a Job Schedule (Hard, Dynamic programming: State machine DP (stocks and jobs))
 
+
+## Regenerating the list
+
+`scripts/questions/sheet365.txt` holds all 365 sheet rows (`Title|E|M|H|slug`, grouped by topic and pattern) and `scripts/questions/generate_questions.py` applies the drop and sort rules. From `backend/`:
+
+```bash
+python3 -I scripts/questions/generate_questions.py scripts/questions/sheet365.txt src/main/resources/questions.csv /tmp/dropped.md
+```
+
+To swap a Premium problem for a free one, edit its `url` in `questions.csv` directly. Re-running the script overwrites those edits.

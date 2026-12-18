@@ -1,0 +1,442 @@
+# Arrays & hashing
+## Hash map / hash set lookup
+Two Sum|E|two-sum
+Contains Duplicate|E|contains-duplicate
+Valid Anagram|E|valid-anagram
+Group Anagrams|M|group-anagrams
+Longest Consecutive Sequence|M|longest-consecutive-sequence
+4Sum II|M|4sum-ii
+Largest Outlier in an Array|M|identify-the-largest-outlier-in-an-array|oa
+Count Pairs with Absolute Difference k|E|count-number-of-pairs-with-absolute-difference-k|oa
+## Boyer-Moore majority vote
+Majority Element|E|majority-element
+Majority Element II|M|majority-element-ii
+## Kadane's algorithm
+Maximum Subarray|M|maximum-subarray
+Maximum Product Subarray|M|maximum-product-subarray
+Maximum Sum Circular Subarray|M|maximum-sum-circular-subarray
+## Simulation and matrix traversal
+Rotate Image|M|rotate-image
+Set Matrix Zeroes|M|set-matrix-zeroes
+Spiral Matrix|M|spiral-matrix
+Next Permutation|M|next-permutation
+## Cyclic sort
+Missing Number|E|missing-number
+Find the Duplicate Number|M|find-the-duplicate-number
+First Missing Positive|H|first-missing-positive
+# Two pointers
+## Two pointers
+Valid Palindrome|E|valid-palindrome
+Two Sum II - Input Array Is Sorted|M|two-sum-ii-input-array-is-sorted
+3Sum|M|3sum
+Container With Most Water|M|container-with-most-water
+Trapping Rain Water|H|trapping-rain-water
+Sort Colors|M|sort-colors
+Move Zeroes|E|move-zeroes
+Remove Duplicates from Sorted Array|E|remove-duplicates-from-sorted-array
+Count the Number of Fair Pairs|M|count-the-number-of-fair-pairs
+Number of Subsequences That Satisfy the Given Sum Condition|M|number-of-subsequences-that-satisfy-the-given-sum-condition
+Count Removable Subarrays Leaving a Sorted Array|H|count-the-number-of-incremovable-subarrays-ii|oa
+# Sliding window
+## Sliding window
+Longest Substring Without Repeating Characters|M|longest-substring-without-repeating-characters
+Longest Repeating Character Replacement|M|longest-repeating-character-replacement
+Permutation in String|M|permutation-in-string
+Find All Anagrams in a String|M|find-all-anagrams-in-a-string
+Max Consecutive Ones III|M|max-consecutive-ones-iii
+Minimum Size Subarray Sum|M|minimum-size-subarray-sum
+Subarray Product Less Than K|M|subarray-product-less-than-k
+Minimum Window Substring|H|minimum-window-substring
+Binary Subarrays With Sum|M|binary-subarrays-with-sum
+Subarrays with K Different Integers|H|subarrays-with-k-different-integers
+Number of Substrings Containing All Three Characters|M|number-of-substrings-containing-all-three-characters
+Minimum Operations to Reduce X to Zero|M|minimum-operations-to-reduce-x-to-zero
+Count Subarrays With Fixed Bounds|H|count-subarrays-with-fixed-bounds
+Longest Same-Colour Wall Segment with k Repaints|M|longest-repeating-character-replacement|oa
+## Monotonic deque
+Sliding Window Maximum|H|sliding-window-maximum
+Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit|M|longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit
+Shortest Subarray with Sum at Least K|H|shortest-subarray-with-sum-at-least-k
+# Prefix sums & difference arrays
+## Prefix sum
+Range Sum Query - Immutable|E|range-sum-query-immutable
+Find Pivot Index|E|find-pivot-index
+Product of Array Except Self|M|product-of-array-except-self
+Subarray Sum Equals K|M|subarray-sum-equals-k
+Contiguous Array|M|contiguous-array
+Subarray Sums Divisible by K|M|subarray-sums-divisible-by-k
+Find the Longest Substring Containing Vowels in Even Counts|M|find-the-longest-substring-containing-vowels-in-even-counts
+Subarray Sums II|M|cses:1661
+Items in Containers|M|plates-between-candles|oa
+## 2D prefix sums
+Range Sum Query 2D - Immutable|M|range-sum-query-2d-immutable
+Number of Submatrices That Sum to Target|H|number-of-submatrices-that-sum-to-target
+## Difference array and line sweep
+Car Pooling|M|car-pooling
+Corporate Flight Bookings|M|corporate-flight-bookings
+Restaurant Customers|M|cses:1619
+## Contribution technique
+Total Appeal of A String|H|total-appeal-of-a-string
+Password Strength (Sum of Distinct Chars over Substrings)|M|total-appeal-of-a-string|oa
+# Binary search
+## Binary search
+Binary Search|E|binary-search
+Find First and Last Position of Element in Sorted Array|M|find-first-and-last-position-of-element-in-sorted-array
+Search in Rotated Sorted Array|M|search-in-rotated-sorted-array
+Find Minimum in Rotated Sorted Array|M|find-minimum-in-rotated-sorted-array
+Single Element in a Sorted Array|M|single-element-in-a-sorted-array
+Find Peak Element|M|find-peak-element
+Search a 2D Matrix|M|search-a-2d-matrix
+Search a 2D Matrix II|M|search-a-2d-matrix-ii
+Kth Missing Positive Number|E|kth-missing-positive-number
+Median of Two Sorted Arrays|H|median-of-two-sorted-arrays
+## Binary search on the answer
+Koko Eating Bananas|M|koko-eating-bananas
+Capacity To Ship Packages Within D Days|M|capacity-to-ship-packages-within-d-days
+Find the Smallest Divisor Given a Threshold|M|find-the-smallest-divisor-given-a-threshold
+Minimum Number of Days to Make m Bouquets|M|minimum-number-of-days-to-make-m-bouquets
+Split Array Largest Sum|H|split-array-largest-sum
+Magnetic Force Between Two Balls|M|magnetic-force-between-two-balls
+Minimum Time to Repair Cars|M|minimum-time-to-repair-cars
+Factory Machines|M|cses:1620
+Find K-th Smallest Pair Distance|H|find-k-th-smallest-pair-distance
+Minimum Time for n Cab Trips|M|minimum-time-to-complete-trips|oa
+# Strings
+## String matching (KMP, Z, Rabin-Karp)
+Longest Common Prefix|E|longest-common-prefix
+Reverse Words in a String|M|reverse-words-in-a-string
+String to Integer (atoi)|M|string-to-integer-atoi
+Rotate String|E|rotate-string
+Multiply Strings|M|multiply-strings
+Find the Index of the First Occurrence in a String|E|find-the-index-of-the-first-occurrence-in-a-string
+Shortest Palindrome|H|shortest-palindrome
+Repeated DNA Sequences|M|repeated-dna-sequences
+IP Check (Validate IPv4 / IPv6)|M|validate-ip-address|oa
+## Palindromic substrings
+Longest Palindromic Substring|M|longest-palindromic-substring
+Palindromic Substrings|M|palindromic-substrings
+Valid Palindrome II|E|valid-palindrome-ii
+# Linked lists
+## In-place reversal
+Reverse Linked List|E|reverse-linked-list
+Merge Two Sorted Lists|E|merge-two-sorted-lists
+Reverse Linked List II|M|reverse-linked-list-ii
+Reverse Nodes in k-Group|H|reverse-nodes-in-k-group
+Rotate List|M|rotate-list
+Add Two Numbers|M|add-two-numbers
+Copy List with Random Pointer|M|copy-list-with-random-pointer
+## Fast and slow pointers
+Middle of the Linked List|E|middle-of-the-linked-list
+Linked List Cycle|E|linked-list-cycle
+Linked List Cycle II|M|linked-list-cycle-ii
+Remove Nth Node From End of List|M|remove-nth-node-from-end-of-list
+Palindrome Linked List|E|palindrome-linked-list
+Reorder List|M|reorder-list
+Intersection of Two Linked Lists|E|intersection-of-two-linked-lists
+Sort List|M|sort-list
+# Stacks & monotonic stacks
+## Stack for matching and expression parsing
+Valid Parentheses|E|valid-parentheses
+Min Stack|M|min-stack
+Evaluate Reverse Polish Notation|M|evaluate-reverse-polish-notation
+Decode String|M|decode-string
+Asteroid Collision|M|asteroid-collision
+Minimum Remove to Make Valid Parentheses|M|minimum-remove-to-make-valid-parentheses
+Basic Calculator II|M|basic-calculator-ii
+Array Burst|M|remove-all-adjacent-duplicates-in-string-ii|oa
+## Monotonic stack
+Next Greater Element I|E|next-greater-element-i
+Daily Temperatures|M|daily-temperatures
+Next Greater Element II|M|next-greater-element-ii
+Online Stock Span|M|online-stock-span
+Largest Rectangle in Histogram|H|largest-rectangle-in-histogram
+Maximal Rectangle|H|maximal-rectangle
+Remove K Digits|M|remove-k-digits
+132 Pattern|M|132-pattern
+Sum of Subarray Minimums|M|sum-of-subarray-minimums
+Car Fleet|M|car-fleet
+# Recursion & backtracking
+## Subsets, permutations, combinations
+Subsets|M|subsets
+Subsets II|M|subsets-ii
+Permutations|M|permutations
+Permutations II|M|permutations-ii
+Combination Sum|M|combination-sum
+Combination Sum II|M|combination-sum-ii
+Letter Combinations of a Phone Number|M|letter-combinations-of-a-phone-number
+Apple Division|E|cses:1623
+## Backtracking
+Generate Parentheses|M|generate-parentheses
+Word Search|M|word-search
+Palindrome Partitioning|M|palindrome-partitioning
+N-Queens|H|n-queens
+Sudoku Solver|H|sudoku-solver
+Restore IP Addresses|M|restore-ip-addresses
+Word Break II|H|word-break-ii
+Matchsticks to Square|M|matchsticks-to-square
+# Heaps & priority queues
+## Top-K elements
+Kth Largest Element in an Array|M|kth-largest-element-in-an-array
+Last Stone Weight|E|last-stone-weight
+Top K Frequent Elements|M|top-k-frequent-elements
+K Closest Points to Origin|M|k-closest-points-to-origin
+Task Scheduler|M|task-scheduler
+Reorganize String|M|reorganize-string
+Furthest Building You Can Reach|M|furthest-building-you-can-reach
+IPO|H|ipo
+Five Star Sellers|M|maximum-average-pass-ratio|oa
+## Two heaps
+Find Median from Data Stream|H|find-median-from-data-stream
+Sliding Window Median|H|sliding-window-median
+## K-way merge
+Merge k Sorted Lists|H|merge-k-sorted-lists
+Kth Smallest Element in a Sorted Matrix|M|kth-smallest-element-in-a-sorted-matrix
+Find K Pairs with Smallest Sums|M|find-k-pairs-with-smallest-sums
+Smallest Range Covering Elements from K Lists|H|smallest-range-covering-elements-from-k-lists
+# Intervals & greedy
+## Merge intervals
+Merge Intervals|M|merge-intervals
+Insert Interval|M|insert-interval
+Non-overlapping Intervals|M|non-overlapping-intervals
+Minimum Number of Arrows to Burst Balloons|M|minimum-number-of-arrows-to-burst-balloons
+Interval List Intersections|M|interval-list-intersections
+Room Allocation|M|cses:1164
+Movie Festival|M|cses:1629
+## Greedy
+Jump Game|M|jump-game
+Jump Game II|M|jump-game-ii
+Gas Station|M|gas-station
+Partition Labels|M|partition-labels
+Candy|H|candy
+Best Time to Buy and Sell Stock II|M|best-time-to-buy-and-sell-stock-ii
+Hand of Straights|M|hand-of-straights
+Valid Parenthesis String|M|valid-parenthesis-string
+Largest Number|M|largest-number
+Minimum Number of Taps to Open to Water a Garden|H|minimum-number-of-taps-to-open-to-water-a-garden
+Tasks and Deadlines|M|cses:1630
+Missing Coin Sum|M|cses:2183
+Min Deletions to Make Letter Frequencies Unique|M|minimum-deletions-to-make-character-frequencies-unique|oa
+# Trees
+## Tree DFS (paths and recursion)
+Binary Tree Inorder Traversal|E|binary-tree-inorder-traversal
+Maximum Depth of Binary Tree|E|maximum-depth-of-binary-tree
+Same Tree|E|same-tree
+Invert Binary Tree|E|invert-binary-tree
+Symmetric Tree|E|symmetric-tree
+Balanced Binary Tree|E|balanced-binary-tree
+Diameter of Binary Tree|E|diameter-of-binary-tree
+Path Sum II|M|path-sum-ii
+Path Sum III|M|path-sum-iii
+Count Complete Tree Nodes|M|count-complete-tree-nodes
+Lowest Common Ancestor of a Binary Tree|M|lowest-common-ancestor-of-a-binary-tree
+Binary Tree Maximum Path Sum|H|binary-tree-maximum-path-sum
+All Nodes Distance K in Binary Tree|M|all-nodes-distance-k-in-binary-tree
+Amount of Time for Binary Tree to Be Infected|M|amount-of-time-for-binary-tree-to-be-infected
+## Tree BFS (level order)
+Binary Tree Level Order Traversal|M|binary-tree-level-order-traversal
+Binary Tree Right Side View|M|binary-tree-right-side-view
+Binary Tree Zigzag Level Order Traversal|M|binary-tree-zigzag-level-order-traversal
+Maximum Width of Binary Tree|M|maximum-width-of-binary-tree
+Vertical Order Traversal of a Binary Tree|H|vertical-order-traversal-of-a-binary-tree
+## BST logic
+Validate Binary Search Tree|M|validate-binary-search-tree
+Kth Smallest Element in a BST|M|kth-smallest-element-in-a-bst
+Lowest Common Ancestor of a Binary Search Tree|M|lowest-common-ancestor-of-a-binary-search-tree
+Delete Node in a BST|M|delete-node-in-a-bst
+Convert Sorted Array to Binary Search Tree|E|convert-sorted-array-to-binary-search-tree
+Binary Search Tree Iterator|M|binary-search-tree-iterator
+Recover Binary Search Tree|M|recover-binary-search-tree
+## Tree construction and serialization
+Construct Binary Tree from Preorder and Inorder Traversal|M|construct-binary-tree-from-preorder-and-inorder-traversal
+Serialize and Deserialize Binary Tree|H|serialize-and-deserialize-binary-tree
+Flatten Binary Tree to Linked List|M|flatten-binary-tree-to-linked-list
+## DP on trees
+House Robber III|M|house-robber-iii
+Binary Tree Cameras|H|binary-tree-cameras
+Subordinates|M|cses:1674
+Tree Diameter|M|cses:1131
+Sum of Distances in Tree|H|sum-of-distances-in-tree
+Longest Path with Different Adjacent Characters|H|longest-path-with-different-adjacent-characters|oa
+## Binary lifting and LCA
+Kth Ancestor of a Tree Node|H|kth-ancestor-of-a-tree-node
+Company Queries II|M|cses:1688
+Distance Queries|M|cses:1135
+# Tries
+## Trie (prefix tree)
+Implement Trie (Prefix Tree)|M|implement-trie-prefix-tree
+Design Add and Search Words Data Structure|M|design-add-and-search-words-data-structure
+Search Suggestions System|M|search-suggestions-system
+Word Search II|H|word-search-ii
+Maximum XOR of Two Numbers in an Array|M|maximum-xor-of-two-numbers-in-an-array
+Command Autocomplete from History|M|search-suggestions-system|oa
+# Graphs
+## Graph BFS and DFS
+Flood Fill|E|flood-fill
+Number of Islands|M|number-of-islands
+Max Area of Island|M|max-area-of-island
+Clone Graph|M|clone-graph
+Surrounded Regions|M|surrounded-regions
+Pacific Atlantic Water Flow|M|pacific-atlantic-water-flow
+Evaluate Division|M|evaluate-division
+Counting Rooms|E|cses:1192
+Maximal Network Rank|M|maximal-network-rank|oa
+Reorder Routes to Reach City 0|M|reorder-routes-to-make-all-paths-lead-to-the-city-zero|oa
+## Multi-source BFS
+Rotting Oranges|M|rotting-oranges
+01 Matrix|M|01-matrix
+Shortest Path in Binary Matrix|M|shortest-path-in-binary-matrix
+Word Ladder|H|word-ladder
+Open the Lock|M|open-the-lock
+Shortest Path with Alternating Colors|M|shortest-path-with-alternating-colors
+Bus Routes|H|bus-routes
+Monsters|M|cses:1194
+Paths Avoiding Breach Radius|M|01-matrix|oa
+## Bipartite check (2-colouring)
+Is Graph Bipartite?|M|is-graph-bipartite
+## Topological sort
+Course Schedule|M|course-schedule
+Course Schedule II|M|course-schedule-ii
+Find Eventual Safe States|M|find-eventual-safe-states
+Minimum Height Trees|M|minimum-height-trees
+Longest Increasing Path in a Matrix|H|longest-increasing-path-in-a-matrix
+Longest Flight Route|M|cses:1680
+## Union-find (disjoint set)
+Number of Provinces|M|number-of-provinces
+Redundant Connection|M|redundant-connection
+Number of Operations to Make Network Connected|M|number-of-operations-to-make-network-connected
+Accounts Merge|M|accounts-merge
+Most Stones Removed with Same Row or Column|M|most-stones-removed-with-same-row-or-column
+Making A Large Island|H|making-a-large-island
+Checking Existence of Edge Length Limited Paths|H|checking-existence-of-edge-length-limited-paths
+Existence of a Path with Edge Limit|M|checking-existence-of-edge-length-limited-paths|oa
+## Dijkstra (weighted shortest path)
+Network Delay Time|M|network-delay-time
+Path With Minimum Effort|M|path-with-minimum-effort
+Swim in Rising Water|H|swim-in-rising-water
+Number of Ways to Arrive at Destination|M|number-of-ways-to-arrive-at-destination
+Minimum Obstacle Removal to Reach Corner|H|minimum-obstacle-removal-to-reach-corner
+Shortest Routes I|M|cses:1671
+Flight Discount|M|cses:1195
+## Bellman-Ford
+Cheapest Flights Within K Stops|M|cheapest-flights-within-k-stops
+## Floyd-Warshall
+Find the City With the Smallest Number of Neighbors at a Threshold Distance|M|find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance
+## Minimum spanning tree
+Min Cost to Connect All Points|M|min-cost-to-connect-all-points
+Road Reparation|M|cses:1675
+## Strongly connected components
+Critical Connections in a Network|H|critical-connections-in-a-network
+Flight Routes Check|M|cses:1682
+Reconstruct Itinerary|H|reconstruct-itinerary
+# Dynamic programming
+## 1D and Fibonacci-style DP
+Climbing Stairs|E|climbing-stairs
+House Robber|M|house-robber
+House Robber II|M|house-robber-ii
+Delete and Earn|M|delete-and-earn
+Decode Ways|M|decode-ways
+Word Break|M|word-break
+Dice Combinations|E|cses:1633
+Frog Jump|H|frog-jump
+Split a Digit String into Primes|M|restore-the-array|oa
+## Grid and matrix DP
+Unique Paths|M|unique-paths
+Minimum Path Sum|M|minimum-path-sum
+Triangle|M|triangle
+Minimum Falling Path Sum|M|minimum-falling-path-sum
+Maximal Square|M|maximal-square
+Dungeon Game|H|dungeon-game
+Cherry Pickup II|H|cherry-pickup-ii
+## 0/1 knapsack
+Partition Equal Subset Sum|M|partition-equal-subset-sum
+Target Sum|M|target-sum
+Ones and Zeroes|M|ones-and-zeroes
+Book Shop|M|cses:1158
+Max Value within Budget (0/1 Knapsack)|M|partition-equal-subset-sum|oa
+## Unbounded knapsack
+Coin Change|M|coin-change
+Coin Change II|M|coin-change-ii
+Combination Sum IV|M|combination-sum-iv
+Perfect Squares|M|perfect-squares
+## Two-sequence DP (LCS)
+Longest Common Subsequence|M|longest-common-subsequence
+Edit Distance|M|edit-distance
+Maximum Length of Repeated Subarray|M|maximum-length-of-repeated-subarray
+Distinct Subsequences|H|distinct-subsequences
+Interleaving String|M|interleaving-string
+Wildcard Matching|H|wildcard-matching
+Regular Expression Matching|H|regular-expression-matching
+Shortest Common Supersequence|H|shortest-common-supersequence
+## Longest increasing subsequence
+Longest Increasing Subsequence|M|longest-increasing-subsequence
+Largest Divisible Subset|M|largest-divisible-subset
+Longest String Chain|M|longest-string-chain
+Russian Doll Envelopes|H|russian-doll-envelopes
+Increasing Subsequence|M|cses:1145
+## Palindrome DP
+Longest Palindromic Subsequence|M|longest-palindromic-subsequence
+Minimum Insertion Steps to Make a String Palindrome|H|minimum-insertion-steps-to-make-a-string-palindrome
+Palindrome Partitioning II|H|palindrome-partitioning-ii
+## Interval DP
+Burst Balloons|H|burst-balloons
+Minimum Score Triangulation of Polygon|M|minimum-score-triangulation-of-polygon
+Minimum Cost to Cut a Stick|H|minimum-cost-to-cut-a-stick
+Removal Game|M|cses:1097
+Strange Printer|H|strange-printer
+## State machine DP (stocks and jobs)
+Best Time to Buy and Sell Stock|E|best-time-to-buy-and-sell-stock
+Best Time to Buy and Sell Stock with Cooldown|M|best-time-to-buy-and-sell-stock-with-cooldown
+Best Time to Buy and Sell Stock with Transaction Fee|M|best-time-to-buy-and-sell-stock-with-transaction-fee
+Best Time to Buy and Sell Stock III|H|best-time-to-buy-and-sell-stock-iii
+Maximum Profit in Job Scheduling|H|maximum-profit-in-job-scheduling
+Minimum Difficulty of a Job Schedule|H|minimum-difficulty-of-a-job-schedule
+Maximum Order Volume (Weighted Interval Scheduling)|H|maximum-profit-in-job-scheduling|oa
+## Bitmask DP
+Partition to K Equal Sum Subsets|M|partition-to-k-equal-sum-subsets
+Shortest Path Visiting All Nodes|H|shortest-path-visiting-all-nodes
+Hamiltonian Flights|H|cses:1690
+Elevator Rides|M|cses:1653
+## Digit DP
+Number of Digit One|H|number-of-digit-one
+Numbers With Repeated Digits|H|numbers-with-repeated-digits
+Counting Numbers|M|cses:2220
+# Bits & math
+## Bit tricks and bitmasking
+Single Number|E|single-number
+Number of 1 Bits|E|number-of-1-bits
+Counting Bits|E|counting-bits
+Single Number II|M|single-number-ii
+Single Number III|M|single-number-iii
+Sum of Two Integers|M|sum-of-two-integers
+Bitwise AND of Numbers Range|M|bitwise-and-of-numbers-range
+XOR Queries of a Subarray|M|xor-queries-of-a-subarray
+XOR World Queries|M|total-hamming-distance|oa
+## Math and number theory
+Greatest Common Divisor of Strings|E|greatest-common-divisor-of-strings
+Count Primes|M|count-primes
+Pow(x, n)|M|powx-n
+Exponentiation|M|cses:1095
+Counting Divisors|M|cses:1713
+Binomial Coefficients|M|cses:1079
+# Design
+## Data structure design
+LRU Cache|M|lru-cache
+Insert Delete GetRandom O(1)|M|insert-delete-getrandom-o1
+Time Based Key-Value Store|M|time-based-key-value-store
+Implement Queue using Stacks|E|implement-queue-using-stacks
+Design Twitter|M|design-twitter
+Design Underground System|M|design-underground-system
+Snapshot Array|M|snapshot-array
+LFU Cache|H|lfu-cache
+In-Memory Database (CodeSignal ICF, 4 levels)|M|time-based-key-value-store|oa
+# Range queries
+## Segment tree and Fenwick tree
+Range Sum Query - Mutable|M|range-sum-query-mutable
+Dynamic Range Minimum Queries|M|cses:1649
+Static Range Minimum Queries|M|cses:1647
+Range Update Queries|M|cses:1651
+Hotel Queries|M|cses:1143
+Count of Smaller Numbers After Self|H|count-of-smaller-numbers-after-self
+Reverse Pairs|H|reverse-pairs
+Inversions of Length 3|M|count-number-of-teams|oa
+The Skyline Problem|H|the-skyline-problem
