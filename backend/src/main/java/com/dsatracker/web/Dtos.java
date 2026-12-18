@@ -55,7 +55,7 @@ public final class Dtos {
 
     public record TodayResponse(
             LocalDate today, LocalDate startDate, LocalDate endDate,
-            DayDto focus, List<DayDto> overdue,
+            DayDto focus, List<DayDto> overdue, List<DayDto> upNext,
             DayDto revisionDay, List<DayDto> revisionItems,
             Streaks streak, int questionsDone, int questionsTotal) {}
 

@@ -42,7 +42,7 @@ public class PlanService {
         Schedule schedule = scheduleFor(user);
         Map<String, Progress> progress = progressByKey(user);
         Set<String> done = doneKeys(progress);
-        TodayPlan plan = TodayPlanner.plan(schedule, done, today);
+        TodayPlan plan = TodayPlanner.plan(schedule, completedOnByKey(progress), today);
 
         List<DayDto> revisionItems = List.of();
         if (plan.revisionDay() != null) {
@@ -54,6 +54,7 @@ public class PlanService {
                 today, schedule.startDate(), schedule.endDate(),
                 plan.focus() == null ? null : toDto(plan.focus(), progress.get(plan.focus().itemKey()), today),
                 plan.overdue().stream().map(d -> toDto(d, progress.get(d.itemKey()), today)).toList(),
+                plan.upNext().stream().map(d -> toDto(d, progress.get(d.itemKey()), today)).toList(),
                 plan.revisionDay() == null ? null : toDto(plan.revisionDay(), progress.get(plan.revisionDay().itemKey()), today),
                 revisionItems,
                 new Streaks(StreakCalculator.current(completionDates(progress), today), StreakCalculator.longest(completionDates(progress))),
@@ -134,6 +135,11 @@ public class PlanService {
 
     private static Set<String> doneKeys(Map<String, Progress> progress) {
         return progress.values().stream().filter(Progress::isDone).map(Progress::getItemKey).collect(Collectors.toSet());
+    }
+
+    private static Map<String, LocalDate> completedOnByKey(Map<String, Progress> progress) {
+        return progress.values().stream().filter(Progress::isDone)
+                .collect(Collectors.toMap(Progress::getItemKey, Progress::getCompletedOn));
     }
 
     private static List<LocalDate> completionDates(Map<String, Progress> progress) {

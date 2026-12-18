@@ -69,11 +69,30 @@ export default function Today() {
         <div className="stat">
           <span className="stat-label">Revision days</span>
           <span className="stat-figure">
-            {stats?.revisionsDone ?? 0} <span className="stat-of">of {stats?.revisionDaysTotal ?? 26}</span>
+            {stats?.revisionsDone ?? 0} <span className="stat-of">of {stats?.revisionDaysTotal ?? 53}</span>
           </span>
           <span className="stat-sub">Every Sunday</span>
         </div>
       </section>
+
+      {!isRevisionDay && t.focus?.progress.done && t.upNext.length > 0 && (
+        <section className="block" aria-labelledby="next-h">
+          <h2 id="next-h" className="block-title">Next up</h2>
+          <p className="muted block-note">Working ahead is fine. Tomorrow starts from the first question you haven’t done.</p>
+          <ul className="rows">
+            {t.upNext.map((d) => (
+              <li key={d.itemKey}>
+                <button className="row row-simple" onClick={() => setOpenKey(d.itemKey)}>
+                  <KeyTag>{d.itemKey}</KeyTag>
+                  <span className="row-title">{d.question.title}</span>
+                  <Difficulty level={d.question.difficulty} />
+                  <span className="row-date">{d.question.topic}</span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {catchUp.length > 0 && (
         <section className="block" aria-labelledby="catchup-h">
@@ -120,7 +139,10 @@ function FocusNote({ focus, today, startDate }) {
     )
   }
   if (focus.date > today) {
-    return <p className="hero-note">Your plan starts {formatMedium(startDate)}. You can start early.</p>
+    if (today < startDate) {
+      return <p className="hero-note">Your plan starts {formatMedium(startDate)}. You can start early.</p>
+    }
+    return <p className="hero-note">You’re ahead of plan. This is the next question you haven’t done.</p>
   }
   return null
 }

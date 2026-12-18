@@ -738,3 +738,8 @@ textarea::placeholder {
 .pattern-details .block-title {
   display: none;
 }
+
+.block-note {
+  margin: -4px 0 12px;
+  font-size: 14px;
+}

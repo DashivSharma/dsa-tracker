@@ -4,6 +4,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 import java.time.LocalDate;
 import java.util.List;
+import java.util.Map;
 import java.util.Set;
 import org.junit.jupiter.api.Test;
 
@@ -101,5 +102,37 @@ class TodayPlannerTest {
         TodayPlan done = TodayPlanner.plan(schedule, all, later);
         assertThat(done.focus()).isNull();
         assertThat(done.overdue()).isEmpty();
+    }
+
+    private static final LocalDate THU = WED.plusDays(1);
+
+    @Test
+    void doingThreeInOneDay_thatDayStillShowsTodaysAsDone_andOffersTheNextOnes() {
+        Map<String, LocalDate> done = Map.of("Q1", WED, "Q2", WED, "Q3", WED);
+        TodayPlan plan = TodayPlanner.plan(schedule, done, WED);
+        assertThat(plan.focus().itemKey()).isEqualTo("Q1");
+        assertThat(keys(plan.upNext())).containsExactly("Q4", "Q5", "Q6");
+    }
+
+    @Test
+    void theNextDay_theFocusRollsForwardToTheFirstQuestionNotDoneYet() {
+        Map<String, LocalDate> done = Map.of("Q1", WED, "Q2", WED, "Q3", WED);
+        TodayPlan plan = TodayPlanner.plan(schedule, done, THU);
+        assertThat(plan.focus().itemKey()).isEqualTo("Q4");
+        assertThat(plan.overdue()).isEmpty();
+        assertThat(keys(plan.upNext())).containsExactly("Q5", "Q6", "Q7");
+    }
+
+    @Test
+    void afterFinishingTheRolledForwardQuestion_itStaysAsTheFocusShownDone() {
+        Map<String, LocalDate> done = Map.of("Q1", WED, "Q2", WED, "Q3", WED, "Q4", THU);
+        assertThat(TodayPlanner.plan(schedule, done, THU).focus().itemKey()).isEqualTo("Q4");
+    }
+
+    @Test
+    void doneEarlyButNothingElseLeft_focusIsNull() {
+        Map<String, LocalDate> done = new java.util.HashMap<>();
+        for (int i = 1; i <= ScheduleTest.BANK.size(); i++) done.put("Q" + i, WED);
+        assertThat(TodayPlanner.plan(schedule, done, THU).focus()).isNull();
     }
 }
